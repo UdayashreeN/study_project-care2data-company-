@@ -1,0 +1,63 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<form method="POST">
+
+{% csrf_token %}
+
+<table class="study-table">
+
+<tr>
+
+<th></th>
+<th>Study name</th>
+<th>Study Phase</th>
+<th>Sponsor Name</th>
+<th>Study Description</th>
+<th>View</th>
+<th>Edit</th>
+
+</tr>
+
+{% for study in studies %}
+
+<tr>
+
+<td>
+<input type="checkbox" name="study_ids" value="{{study.id}}">
+</td>
+
+<td>{{study.study_name}}</td>
+
+<td>{{study.study_phase}}</td>
+
+<td>{{study.sponsor_name}}</td>
+
+<td>{{study.study_description}}</td>
+
+<td>
+<a href="{% url 'view_study' study.id %}" class="action-btn">View</a>
+</td>
+
+<td>
+<a href="{% url 'edit_study' study.id %}" class="action-btn">Edit</a>
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+<div class="button-group">
+
+<a href="{% url 'add_study' %}" class="main-btn">Add Study</a>
+
+<button type="submit" class="main-btn">Delete Study</button>
+
+</div>
+
+</form>
+
+{% endblock %}

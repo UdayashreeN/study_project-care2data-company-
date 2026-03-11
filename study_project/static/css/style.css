@@ -1,0 +1,75 @@
+body{
+
+background:#db63b3;
+font-family:Arial;
+
+}
+
+.container{
+
+width:85%;
+margin:40px auto;
+background:#ec34af;
+border:2px solid black;
+padding:25px;
+
+}
+
+.title{
+
+text-align:center;
+
+}
+
+.study-table{
+
+width:90%;
+margin:auto;
+border-collapse:collapse;
+background:white;
+
+}
+
+.study-table th,
+.study-table td{
+
+border:1px solid black;
+padding:6px;
+text-align:center;
+
+}
+
+.study-table th{
+
+background:#ebe5e5;
+
+}
+
+.action-btn{
+
+background:#e0e0e0;
+border:1px solid black;
+padding:3px 10px;
+text-decoration:none;
+color:black;
+
+}
+
+.button-group{
+
+width:60%;
+margin:30px auto;
+display:flex;
+justify-content:space-between;
+
+}
+
+.main-btn{
+
+background:#4a6fb5;
+color:white;
+padding:8px 30px;
+text-decoration:none;
+border:none;
+
+}

@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h3>Study Details</h3>
+
+<p><b>Name:</b> {{study.study_name}}</p>
+
+<p><b>Description:</b> {{study.study_description}}</p>
+
+<p><b>Phase:</b> {{study.study_phase}}</p>
+
+<p><b>Sponsor:</b> {{study.sponsor_name}}</p>
+
+<a href="{% url 'study_list' %}">Back</a>
+
+{% endblock %}

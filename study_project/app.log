@@ -1,0 +1,193 @@
+Watching for file changes with StatReloader
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Downloads\care2data\study_project\studies\views.py", line 12, in study_list
+    return render(request, 'studies/study_list.html', {'studies': studies})
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: studies/study_list.html
+"GET / HTTP/1.1" 500 83334
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3542
+"GET / HTTP/1.1" 200 393
+"GET /static/css/style.css HTTP/1.1" 200 415
+"GET /add/ HTTP/1.1" 200 764
+"GET /add/ HTTP/1.1" 200 767
+"GET /static/css/style.css HTTP/1.1" 200 921
+"GET /add/ HTTP/1.1" 200 767
+"GET /add/ HTTP/1.1" 200 767
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /add/ HTTP/1.1" 200 767
+Study Created Successfully
+"POST /add/ HTTP/1.1" 302 0
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Downloads\care2data\study_project\studies\views.py", line 12, in study_list
+    return render(request, 'studies/study_list.html', {'studies': studies})
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\template\defaulttags.py", line 511, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Admin\Downloads\care2data\venv\Lib\site-packages\django\urls\resolvers.py", line 842, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'delete_study' with no arguments not found. 1 pattern(s) tried: ['delete/(?P<id>[0-9]+)/\\Z']
+"GET / HTTP/1.1" 500 151332
+C:\Users\Admin\Downloads\care2data\study_project\studies\models.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\Admin\Downloads\care2data\study_project\studies\models.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\Admin\Downloads\care2data\study_project\studies\models.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\Admin\Downloads\care2data\study_project\studies\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\Admin\Downloads\care2data\study_project\studies\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 989
+"GET /static/css/style.css HTTP/1.1" 200 793
+"POST / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 200 715
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /add/ HTTP/1.1" 200 1346
+"POST /add/ HTTP/1.1" 302 0
+"GET / HTTP/1.1" 200 996
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /view/2/ HTTP/1.1" 200 418
+"GET / HTTP/1.1" 200 996
+"GET /edit/2/ HTTP/1.1" 200 1400
+"POST /edit/2/ HTTP/1.1" 302 0
+"GET / HTTP/1.1" 200 996
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /add/ HTTP/1.1" 200 1346
+"GET / HTTP/1.1" 200 996
+C:\Users\Admin\Downloads\care2data\study_project\studies\views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /add/ HTTP/1.1" 200 1346
+"GET /static/css/style.css HTTP/1.1" 304 0
+New study added: udayashree
+"POST /add/ HTTP/1.1" 302 0
+Study list page loaded
+"GET / HTTP/1.1" 200 1269
+Watching for file changes with StatReloader
+Study list page loaded
+"GET / HTTP/1.1" 200 1269
+"GET /static/css/style.css HTTP/1.1" 304 0
+Viewed study ID: 3
+"GET /view/3/ HTTP/1.1" 200 410
+Study list page loaded
+"GET / HTTP/1.1" 200 1269
+"GET /edit/3/ HTTP/1.1" 200 1393
+Study updated: ID 3
+"POST /edit/3/ HTTP/1.1" 302 0
+Study list page loaded
+"GET / HTTP/1.1" 200 1268
+Study list page loaded
+Deleted studies with IDs: ['2']
+"POST / HTTP/1.1" 302 0
+Study list page loaded
+"GET / HTTP/1.1" 200 987
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/css/style.css HTTP/1.1" 304 0
+Not Found: /.well-known/appspecific/com.chrome.devtools.json
+"GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 3377
+Study list page loaded
+"GET / HTTP/1.1" 200 987
+"GET /static/css/style.css HTTP/1.1" 200 793
+Watching for file changes with StatReloader
+Study list page loaded
+"GET / HTTP/1.1" 200 987
+"GET /static/css/style.css HTTP/1.1" 200 793
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3266
+"GET /add/ HTTP/1.1" 200 1346
+New study added: gayu
+"POST /add/ HTTP/1.1" 302 0
+Study list page loaded
+"GET / HTTP/1.1" 200 1266
+Viewed study ID: 4
+"GET /view/4/ HTTP/1.1" 200 416
+"GET /edit/4/ HTTP/1.1" 200 1398
+Study updated: ID 4
+"POST /edit/4/ HTTP/1.1" 302 0
+Study list page loaded
+"GET / HTTP/1.1" 200 1265
+C:\Users\dell\Desktop\care2data\study_project\studies\models.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\dell\Desktop\care2data\study_project\studies\models.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\dell\Desktop\care2data\study_project\studies\models.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\dell\Desktop\care2data\study_project\studies\models.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\dell\Desktop\care2data\study_project\studies\models.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\dell\Desktop\care2data\study_project\studies\models.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\dell\Desktop\care2data\study_project\studies\models.py changed, reloading.
+Watching for file changes with StatReloader
+Study list page loaded
+"GET / HTTP/1.1" 200 1265
+"GET /static/css/style.css HTTP/1.1" 200 793
+"GET /add/ HTTP/1.1" 200 1392
+New study added: sanjay
+"POST /add/ HTTP/1.1" 302 0
+Study list page loaded
+"GET / HTTP/1.1" 200 1544
+"GET /static/css/style.css HTTP/1.1" 304 0
+Study list page loaded
+Deleted studies with IDs: ['4']
+"POST / HTTP/1.1" 302 0
+Study list page loaded
+"GET / HTTP/1.1" 200 1266
