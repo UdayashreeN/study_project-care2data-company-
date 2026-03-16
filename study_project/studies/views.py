@@ -5,7 +5,7 @@ from .models import Study
 from .forms import StudyForm
 
 
-# Create logger
+
 logger = logging.getLogger('studies')
 
 
@@ -17,7 +17,7 @@ def study_list(request):
 
         logger.info("Study list page loaded")
 
-        # BULK DELETE
+        
         if request.method == "POST":
 
             ids = request.POST.getlist("study_ids")
